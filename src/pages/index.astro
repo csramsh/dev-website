@@ -109,7 +109,7 @@ import { Icon } from 'astro-icon/components'
   >
     <Heading level="h2">What is a "Node"?</Heading>
     <p class="text-2xl">
-      A node is a LoRa device flashed with Meshtastic firmware. They can be purchased pre-built, assembled from a kit,
+      A node is a LoRa device flashed with Meshtastic or MeshCore firmware. Most can do either, but not both at one time. They can be purchased pre-built, assembled from a kit,
       or home-built. Low-power units can run off a small solar panel placed on a rooftop — no power infrastructure
       required.
     </p>
@@ -134,7 +134,7 @@ import { Icon } from 'astro-icon/components'
       <div class="flex flex-col items-start gap-4">
         <Heading level="h2">Common Questions</Heading>
         <p class="text-2xl">
-          New to Meshtastic or CSRA Mesh? We have guides covering initial setup, MQTT configuration, OTA firmware
+          New to Meshtastic, MeshCore, or CSRA Mesh? We have guides covering initial setup, MQTT configuration, OTA firmware
           updates, and more.
         </p>
         <Link href="/faqs" isButton type="primary" animateOnHover animationType="boop">
@@ -144,17 +144,16 @@ import { Icon } from 'astro-icon/components'
       </div>
       <div class="space-content">
         <Accordion>
-          <AccordionItem name="faq" title="How do I get started with Meshtastic?" open>
+          <AccordionItem name="faq" title="How do I get started with the Mesh?" open>
             <p>
-              Purchase a LoRa node (many are available pre-built), install the Meshtastic app on your iOS or Android
-              device, and follow our Quick Start Guide on the FAQs page. The key is making sure your node has an antenna
+              Purchase a LoRa node (many are available pre-built), install your chosen system app (Meshtastic or MeshCore) on your iOS or Android
+              device, and follow our Quick Start Guide on the FAQs page. One note - always make sure your node has an antenna
               attached before powering it on!
             </p>
           </AccordionItem>
           <AccordionItem name="faq" title="How can I join the CSRA Mesh network?">
             <p>
-              Join us on Discord or Facebook and set up your node using our Quick Start Guide. The important settings
-              are: region US, modem preset LONG_FAST, channel LongFast with PSK AQ==, and frequency override 906.875.
+              Join us on Discord or Facebook! Then setup your node, join in on the conversations, and help others test their nodes.
             </p>
           </AccordionItem>
           <AccordionItem name="faq" title="What if I don't see any other nodes?">
@@ -165,7 +164,7 @@ import { Icon } from 'astro-icon/components'
           </AccordionItem>
           <AccordionItem name="faq" title="Do I need a ham radio license?">
             <p>
-              No license is required to use Meshtastic. The platform uses LoRa in the unlicensed ISM band. However, many
+              No license is required to use the Mesh. These platforms use LoRa in the unlicensed ISM band. However, many
               of our members are also Amateur Radio operators who bring additional skills and knowledge to the community.
             </p>
           </AccordionItem>
